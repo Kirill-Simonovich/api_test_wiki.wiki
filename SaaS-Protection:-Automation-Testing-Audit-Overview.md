@@ -1,7 +1,7 @@
 ### Audit Report on Automated Testing in the SaaS Protection Project
 
 #### Overview
-The SaaS Protection project currently has automated tests in place using Java for frontend tests (129 tests) and Python for backend tests (46 tests). However, these tests are written using outdated versions of Selenium (from 2018 and earlier). 
+The SaaS Protection project currently has automated tests in place using Java for frontend tests (129 tests) and Python for backend tests (46 tests). However, these tests are written using outdated versions of Selenium (from 2018). 
 
 #### Key Findings
 1. **Test Results Usage**: The results from these tests are not being utilized by the team.
@@ -10,7 +10,7 @@ The SaaS Protection project currently has automated tests in place using Java fo
 4. **Test Execution**: The tests do not run without significant manual intervention.
 5. **Test Case Documentation**: There is no documentation or test cases associated with these automated tests, making them difficult to maintain and understand.
 6. **Dependency on Pet Projects**: The tests rely on personal projects (pet projects) developed by other developers, leading to concerns about long-term support and reliability.
-7. **Test Coverage**: The number of tests is minimal, and the coverage likely does not reach 1%. Moreover, the tests that do exist do not cover complex scenarios.
+7. **Test Coverage**: The number of tests is minimal, and coverage likely falls below 1%. The existing tests are simplistic and do not address complex scenarios. Similar basic tests could be written in large numbers for each page, but they wouldn’t significantly improve overall coverage.
 
 #### Development Team Context
 - The development team primarily uses PHP and Go as their programming languages. Supporting automated tests in Python and Java is not feasible for the team.
